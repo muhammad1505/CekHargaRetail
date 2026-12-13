@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Barcode mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,38h4v32h-4zM38,38h2v32h-2zM44,38h5v32h-5zM53,38h2v32h-2zM59,38h3v32h-3zM66,38h2v32h-2zM72,38h6v32h-6z" />
+    <!-- Price tag accent -->
+    <path
+        android:fillColor="#B9F5DE"
+        android:pathData="M54,22L74,42L54,62L34,42Z" />
+    <path
+        android:fillColor="#075B46"
+        android:pathData="M56,38a3,3 0,1 0,6 0a3,3 0,1 0,-6 0" />
+</vector>
