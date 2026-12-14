@@ -163,7 +163,7 @@ fun ProductScreen(
                             context.openExternalUrl(
                                 OfficialSources.priceLookupUrl(
                                     state.selectedRetailerId,
-                                    state.product.name,
+                                    state.product?.name ?: state.barcode,
                                     state.barcode,
                                 ),
                             )
