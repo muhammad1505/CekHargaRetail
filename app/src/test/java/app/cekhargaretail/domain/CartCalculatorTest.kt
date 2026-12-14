@@ -42,8 +42,8 @@ class CartCalculatorTest {
         assertEquals(5, totals.unitCount)
         assertEquals(35_000, totals.normalTotal)
         assertEquals(35_000, totals.effectiveTotal)
-        assertEquals(20_000, totals.lines[0].subtotal)
-        assertEquals(15_000, totals.lines[1].subtotal)
+        assertEquals(20_000L, totals.lines[0].subtotal)
+        assertEquals(15_000L, totals.lines[1].subtotal)
         assertTrue(totals.complete)
     }
 

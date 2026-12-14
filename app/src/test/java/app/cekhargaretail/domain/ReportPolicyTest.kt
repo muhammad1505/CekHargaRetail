@@ -27,8 +27,8 @@ class ReportPolicyTest {
 
     @Test
     fun `selisih positif ketika kasir lebih mahal dan negatif ketika lebih murah`() {
-        assertEquals(2_000, ReportPolicy.difference(10_000, 12_000))
-        assertEquals(-1_000, ReportPolicy.difference(10_000, 9_000))
+        assertEquals(2_000L, ReportPolicy.difference(10_000, 12_000))
+        assertEquals(-1_000L, ReportPolicy.difference(10_000, 9_000))
         assertNull(ReportPolicy.difference(null, 9_000))
     }
 
